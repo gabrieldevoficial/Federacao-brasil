@@ -171,6 +171,7 @@ const UNIS=["Direito","Economia","Administração","Medicina","Engenharia","Ciê
 const KEY="federacao-brasil:personagem";
 let P={nome:"",idade:35,gen:"h",uni:"Direito",pele:2,estilo:0,cor:1,roupa:0,oculos:false,pelos:0};
 const $=id=>document.getElementById(id);
+let UID=0,USR="",TEM=false,conf=false,G=null,GRAW=null,SB=null,_t=null;
 
 function avatar(p){
   const f=p.gen==="m",sk=PELES[p.pele][1],hc=CORES[p.cor][1],r=ROUPAS[p.gen][p.roupa]||ROUPAS[p.gen][0],st=p.estilo;
@@ -208,5 +209,4 @@ function chips(id,items,get,set,sw){
   items.forEach((it,i)=>{
     const b=document.createElement("button");b.type="button";b.className="op"+(sw?" sw":"");
     if(sw){b.style.background=it[1];b.setAttribute("aria-label",it[0]);b.title=it[0]}else b.textContent=typeof it==="string"?it:it.n||it[0];
-    b.setAttribute("aria-pressed",get(i));
-    b.onclick=()=>{set(i);build();};el.appendChil
+    b.setAttribute("
